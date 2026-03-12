@@ -52,7 +52,10 @@ const Newsapp = () => {
         <button onClick={userInput} value="health">Health</button>
         <button onClick={userInput} value="fitness">Fitness</button>
       </div>
-
+<br>
+</br>
+<br>
+</br>
       <div>
         {data?<Card datas={data}/> : null}
        
