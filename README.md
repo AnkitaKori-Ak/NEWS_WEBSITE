@@ -30,3 +30,5 @@ JavaScript (ES6+)
 HTML & CSS
 
 News API
+
+studing about pull request.
